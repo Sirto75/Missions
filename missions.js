@@ -110,7 +110,7 @@
           {date:"2020-04-10", label:"Earth flyby (assist)"},
           {date:"2020-10-15", label:"1st Venus flyby"},
           {date:"2021-10-01", label:"1st Mercury flyby"},
-          {date:"2026-11-21", label:"Mercury orbit insertion (planned)"}
+          {date:"2026-11-21", label:"Mercury orbit insertion"}
         ]
       },
 
@@ -932,7 +932,7 @@
         },
         events:[
           {date:"2025-11-13", label:"Launch", type:"start"},
-          {date:"2027-09", label:"Mars orbit insertion"}
+          {date:"2027-09-07", label:"Mars orbit insertion"}
         ]
       },
 
@@ -1064,7 +1064,7 @@
         events:[
           {date:"2024-10-07", label:"Launch", type:"start"},
           {date:"2025-03-12", label:"Mars flyby"},
-          {date:"2026-11", label:"Didymos orbital insertion"}
+          {date:"2026-11-04", label:"Didymos orbital insertion"}
         ]
       },
       {
