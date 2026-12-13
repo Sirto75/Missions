@@ -110,7 +110,8 @@
           {date:"2020-04-10", label:"Earth flyby (assist)"},
           {date:"2020-10-15", label:"1st Venus flyby"},
           {date:"2021-10-01", label:"1st Mercury flyby"},
-          {date:"2026-11-21", label:"Mercury orbit insertion"}
+          {date:"2026-11-21", label:"Mercury orbit insertion"},
+          {date:"2026-12-10", label:"MPO / Mio separation"}
         ]
       },
 
@@ -752,26 +753,6 @@
 
       /* ===== MARS ===== */
       {
-        id:"odyssey",
-        cluster:"mars",
-        type:"generic",
-        label:"🛰️ Mars Odyssey 🇺🇸",
-        name:"Mars Odyssey",
-        url:"https://science.nasa.gov/mission/odyssey/",
-        summaries:{
-          en:"Mars Odyssey is a long-lived NASA orbiter studying Martian geology and climate and serving as a communications relay for surface missions.",
-          it:"Mars Odyssey è un orbiter NASA di lunga durata che studia geologia e clima marziani e funge da relay di comunicazioni per missioni di superficie.",
-          es:"Mars Odyssey es un orbitador de larga duración que estudia geología y clima de Marte y actúa como relay de comunicaciones para misiones de superficie. Ha cartografiado firmas relacionadas con agua y sigue apoyando operaciones.",
-          pt:"A Mars Odyssey é um orbitador de longa duração que estuda geologia e clima de Marte e atua como relé de comunicações para missões de superfície. Mapeou assinaturas relacionadas à água e continua apoiando operações.",
-          fr:"Mars Odyssey est un orbiteur NASA de longue durée qui étudie géologie et climat martiens et sert aussi de relais de communications pour les missions de surface. Il a cartographié des signatures liées à l’eau et continue à soutenir les opérations.",
-          de:"Mars Odyssey ist ein langlebiger NASA-Orbiter zur Erforschung von Mars-Geologie und -Klima und dient zudem als Kommunikations-Relay. Er kartierte u.a. wasserbezogene Signaturen und unterstützt weiterhin Oberflächenmissionen."
-        },
-        events:[
-          {date:"2001-04-07", label:"Launch", type:"start"},
-          {date:"2001-10-24", label:"Mars orbit insertion"}
-        ]
-      },
-      {
         id:"marsExpress",
         cluster:"mars",
         type:"generic",
@@ -1085,6 +1066,7 @@
         events:[
           {date:"2025-05-28", label:"Launch", type:"start"},
           {date:"2026-07-04", label:"Arrival at (469219) Kamoʻoalewa; sampling campaign Jul 2026–Apr 2027"},
+          {date:"2026-12-05", label:"First sample collection at Kamoʻoalewa"},
           {date:"2027-11-29", label:"Sample return capsule landing (planned)"},
           {date:"2033", label:"311P/PANSTARRS comet flyby"}
         ]
@@ -1195,7 +1177,8 @@
         events:[
           {"date":"1977-09-05","label":"Launch","type":"start"},
           {"date":"1979-03-05","label":"Jupiter flyby"},
-          {"date":"1980-11-12","label":"Saturn flyby"}
+          {"date":"1980-11-12","label":"Saturn flyby"},
+          {"date":"2026-11-18","label":"One light-day from Earth"}
         ]
       },
       {
